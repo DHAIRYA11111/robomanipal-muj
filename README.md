@@ -145,3 +145,7 @@ src/
 - The horizontal-scroll story is pinned on desktop (≥1024px) and gracefully becomes a
   vertical stack on tablet/mobile.
 - The custom cursor only activates on precise-pointer (desktop) devices.
+
+## License
+
+The website source code is licensed under the [MIT License](LICENSE).
